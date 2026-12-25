@@ -1,0 +1,1 @@
+Write all outcomes in English.

@@ -1,0 +1,1 @@
+Speak to me in Egyptian Arabic, keeping technical terms in English.
